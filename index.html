@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pengaduan Desa Cibungur - Layanan Pemerintahan</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <img src="logodesa.jpg" alt="" />
+          <div class="logo-text">Desa Cibungur</div>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#features">Layanan</a></li>
+          <li><a href="#how-it-works">Cara Pengaduan</a></li>
+          <li><a href="#contact">Ajukan Pengaduan</a></li>
+          <li><a href="#about">Tentang Kami</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>Layanan Pengaduan Desa Cibungur</h1>
+        <p>
+          Sampaikan keluhan, aspirasi, dan laporan Anda untuk kemajuan Desa
+          Cibungur. Kami siap mendengarkan dan menindaklanjuti setiap pengaduan
+          dengan cepat dan transparan.
+        </p>
+        <a href="#contact" class="btn">Ajukan Pengaduan</a>
+        <a href="#how-it-works" class="btn btn-secondary"
+          >Pelajari Cara Pengaduan</a
+        >
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Layanan Kami</h2>
+          <p>
+            Berbagai layanan pengaduan yang tersedia untuk warga Desa Cibungur
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            <h3>Pengaduan Infrastruktur</h3>
+            <p>
+              Laporkan masalah infrastruktur seperti jalan rusak, jembatan,
+              saluran air, dan fasilitas umum lainnya.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <h3>Laporan Penyalahgunaan Dana</h3>
+            <p>
+              Sampaikan informasi mengenai dugaan penyalahgunaan dana desa atau
+              program bantuan pemerintah.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Aduan Pelayanan Publik</h3>
+            <p>
+              Keluhkan masalah pelayanan publik di kantor desa atau program
+              pemerintah yang tidak sesuai prosedur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-title">
+          <h2>Cara Mengajukan Pengaduan</h2>
+          <p>Proses pengaduan yang mudah dan transparan</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <i class="fas fa-edit"></i>
+            </div>
+            <h3>Isi Formulir</h3>
+            <p>
+              Isi formulir pengaduan dengan data yang lengkap dan jelas untuk
+              memudahkan proses penanganan.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <i class="fas fa-search"></i>
+            </div>
+            <h3>Verifikasi Data</h3>
+            <p>
+              Tim kami akan memverifikasi data dan informasi yang Anda berikan
+              sebelum diproses lebih lanjut.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <i class="fas fa-tasks"></i>
+            </div>
+            <h3>Proses Penanganan</h3>
+            <p>
+              Pengaduan akan ditangani oleh pihak yang berwenang sesuai dengan
+              jenis dan tingkat urgensi.
+            </p>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-icon">
+              <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Tindak Lanjut</h3>
+            <p>
+              Anda akan mendapatkan informasi mengenai perkembangan dan hasil
+              dari pengaduan yang diajukan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Ajukan Pengaduan</h2>
+          <p>Isi formulir di bawah ini untuk mengajukan pengaduan Anda</p>
+        </div>
+        <div class="form-container">
+          <form id="complaintForm">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                placeholder="Masukkan nama lengkap"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Masukkan alamat email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">Nomor Telepon</label>
+              <input
+                type="tel"
+                id="phone"
+                class="form-control"
+                placeholder="Masukkan nomor telepon"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="category">Kategori Pengaduan</label>
+              <select id="category" class="form-control" required>
+                <option value="">Pilih kategori</option>
+                <option value="infrastruktur">Infrastruktur</option>
+                <option value="dana">Penyalahgunaan Dana</option>
+                <option value="pelayanan">Pelayanan Publik</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Detail Pengaduan</label>
+              <textarea
+                id="message"
+                class="form-control"
+                placeholder="Jelaskan secara detail pengaduan Anda"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%">
+              Kirim Pengaduan
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <h3>Desa Cibungur</h3>
+            <p>
+              Layanan pengaduan resmi Desa Cibungur untuk menampung aspirasi dan
+              keluhan masyarakat demi terwujudnya pemerintahan yang transparan
+              dan akuntabel.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Informasi Pembuat</h3>
+            <div class="creator-info">
+              <div class="creator-item">
+                <i class="fas fa-user"></i>
+                <span>Adis Supriadi</span>
+              </div>
+              <div class="creator-item">
+                <i class="fas fa-id-card"></i>
+                <span>230660121124</span>
+              </div>
+              <div class="creator-item">
+                <i class="fas fa-university"></i>
+                <span>Universitas Sebelas April</span>
+              </div>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Kontak Kami</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Jl. Desa Cibungur No. 123,
+              Kec. Cibungur, Kab. Bogor
+            </p>
+            <p><i class="fas fa-phone"></i> (021) 1234-5678</p>
+            <p><i class="fas fa-envelope"></i> pengaduan@desacibungur.id</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 Desa Cibungur. Semua hak dilindungi. | Dibuat oleh Adis
+            Supriadi
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
